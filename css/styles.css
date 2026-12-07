@@ -1,0 +1,306 @@
+@import '../assets/fuente/fuentes.css';
+
+:root {
+  --bg-gamer: #070a12;
+  --glass-panel: rgba(14, 20, 34, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --neon-cyan: #00f0ff;
+  --neon-purple: #a855f7;
+}
+
+body {
+  background: radial-gradient(circle at top right, #1e1344, var(--bg-gamer) 65%);
+  color: #f8fafc;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+.titulo-gamer {
+  font-family: var(--font-display);
+  letter-spacing: 0.5px;
+}
+
+.glass-nav {
+  background: rgba(7, 10, 18, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+/* =========================================================
+   ANIMACIÓN FUTURISTA DE DEFORMACIÓN Y RECONSTRUCCIÓN DEL LOGO
+   ========================================================= */
+.amr-cyber-logo-box {
+  position: relative;
+  max-width: 390px;
+  cursor: pointer;
+  filter: drop-shadow(0 0 22px rgba(0, 240, 255, 0.25));
+}
+
+.amr-cyber-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Asegura que cada pieza SVG gire y se deforme desde su propio centro */
+#amr-anillo-hud,
+#amr-ala-izq,
+#amr-ala-der,
+#amr-escudo-hex,
+#amr-nucleo-central,
+.nav-hex-icon {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+#amr-anillo-hud {
+  animation: rotarHudContinuo 16s linear infinite;
+}
+
+#amr-escudo-hex {
+  animation: deformarReconstruirEscudo 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+#amr-ala-izq {
+  animation: fragmentarAlaIzquierda 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+#amr-ala-der {
+  animation: fragmentarAlaDerecha 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+#amr-nucleo-central {
+  animation: glitchNucleoAMR 5.2s ease-in-out infinite;
+}
+
+/* Al pasar el mouse por encima se acelera la reconstrucción */
+.amr-cyber-logo-box:hover #amr-escudo-hex,
+.amr-cyber-logo-box:hover #amr-ala-izq,
+.amr-cyber-logo-box:hover #amr-ala-der,
+.amr-cyber-logo-box:hover #amr-nucleo-central {
+  animation-duration: 1.8s;
+}
+
+.logo-nav-futurista:hover .nav-hex-icon {
+  animation: deformarReconstruirEscudo 1.4s ease-in-out;
+}
+
+@keyframes rotarHudContinuo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Fase 1 (0-55%): Estable | Fase 2 (60-72%): Se deforma y distorsiona | Fase 3 (78-100%): Se reconstruye */
+@keyframes deformarReconstruirEscudo {
+  0%, 55%, 100% {
+    transform: translate(0, 0) skewX(0deg) scale(1);
+    filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.4));
+  }
+  60% {
+    transform: translate(-6px, 2px) skewX(16deg) scale(1.07, 0.86);
+    filter: drop-shadow(-5px 0 12px #ff007f) drop-shadow(5px 0 12px #00f0ff);
+  }
+  66% {
+    transform: translate(8px, -4px) skewX(-22deg) scale(0.88, 1.14);
+    filter: drop-shadow(6px 0 14px #a855f7) drop-shadow(-6px 0 14px #00f0ff);
+  }
+  72% {
+    transform: translate(0, 0) skewX(6deg) scale(1.04);
+    filter: drop-shadow(0 0 22px #00f0ff);
+  }
+  78% {
+    transform: translate(0, 0) skewX(0deg) scale(1);
+  }
+}
+
+@keyframes fragmentarAlaIzquierda {
+  0%, 55%, 100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+  62% {
+    transform: translate(-28px, -14px) rotate(-18deg) skewY(12deg) scale(0.85);
+    opacity: 0.65;
+  }
+  69% {
+    transform: translate(-18px, 16px) rotate(10deg) scale(1.1);
+    opacity: 0.4;
+  }
+  76% {
+    transform: translate(3px, 0) rotate(0deg) scale(1.02);
+    opacity: 1;
+  }
+}
+
+@keyframes fragmentarAlaDerecha {
+  0%, 55%, 100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+  62% {
+    transform: translate(28px, 14px) rotate(18deg) skewY(-12deg) scale(0.85);
+    opacity: 0.65;
+  }
+  69% {
+    transform: translate(18px, -16px) rotate(-10deg) scale(1.1);
+    opacity: 0.4;
+  }
+  76% {
+    transform: translate(-3px, 0) rotate(0deg) scale(1.02);
+    opacity: 1;
+  }
+}
+
+@keyframes glitchNucleoAMR {
+  0%, 56%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  61% {
+    transform: translate(5px, -2px) skewX(-14deg);
+    opacity: 0.75;
+  }
+  65% {
+    transform: translate(-7px, 3px) skewX(18deg) scale(1.08);
+    opacity: 0.45;
+  }
+  70% {
+    transform: translate(3px, 0) scale(0.95);
+    opacity: 0.9;
+  }
+  76% {
+    transform: translate(0, 0) scale(1.03);
+    opacity: 1;
+  }
+}
+
+/* =========================================================
+   TARJETAS, DISEÑO RESPONSIVO Y VISOR VR/AR
+   ========================================================= */
+.glass-card {
+  background: var(--glass-panel);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recarga-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.recarga-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.recarga-card:hover::before {
+  left: 140%;
+}
+
+.recarga-card:hover {
+  transform: translateY(-8px) scale(1.015);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 14px 34px rgba(0, 240, 255, 0.25);
+}
+
+.card-game-banner {
+  position: relative;
+  height: 138px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.card-game-banner .emblema-juego {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.65));
+  transition: transform 0.35s ease;
+}
+
+.recarga-card:hover .card-game-banner .emblema-juego {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+.text-neon-cyan {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+}
+
+.text-neon-purple {
+  color: #c084fc;
+  text-shadow: 0 0 12px rgba(168, 85, 247, 0.45);
+}
+
+@keyframes pulsoNeon {
+  0%, 100% { box-shadow: 0 0 12px rgba(0, 240, 255, 0.4); }
+  50% { box-shadow: 0 0 24px rgba(168, 85, 247, 0.7); }
+}
+
+.btn-neon {
+  background: linear-gradient(135deg, #00f0ff, #0284c7);
+  color: #050a14;
+  border: none;
+  animation: pulsoNeon 2.8s infinite;
+}
+
+.btn-neon:hover {
+  background: linear-gradient(135deg, #67e8f9, #00f0ff);
+  color: #050a14;
+}
+
+.visor-vrar-wrapper {
+  position: relative;
+  width: 100%;
+  height: 410px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid rgba(0, 240, 255, 0.45);
+  background: radial-gradient(circle at center, #0d172a, #04060b);
+}
+
+#camara-ar-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  z-index: 1;
+}
+
+.visor-vrar-wrapper a-scene {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .visor-vrar-wrapper {
+    height: 310px;
+  }
+  .display-5 {
+    font-size: 1.85rem;
+  }
+  .amr-cyber-logo-box {
+    max-width: 300px;
+  }
+}
