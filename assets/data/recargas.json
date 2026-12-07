@@ -1,0 +1,80 @@
+[
+  {
+    "id": "AMR-FF1",
+    "juego": "Free Fire",
+    "paquete": "520 Diamantes + 52 Bono",
+    "plataforma": "Móvil",
+    "tipo": "Moneda Virtual",
+    "precio": 5.50,
+    "minutosEntrega": 5,
+    "popularidad": 98,
+    "color3d": "#00f0ff",
+    "figura3d": "octahedron",
+    "fechaFinPromo": "2026-12-05T23:59:59"
+  },
+  {
+    "id": "AMR-COD1",
+    "juego": "Call of Duty: Mobile",
+    "paquete": "880 CP (Call of Duty Points)",
+    "plataforma": "Móvil",
+    "tipo": "Moneda Virtual",
+    "precio": 10.99,
+    "minutosEntrega": 8,
+    "popularidad": 94,
+    "color3d": "#f59e0b",
+    "figura3d": "dodecahedron",
+    "fechaFinPromo": "2026-12-08T23:59:59"
+  },
+  {
+    "id": "AMR-EF1",
+    "juego": "eFootball 2026",
+    "paquete": "1,040 Monedas eFootball",
+    "plataforma": "Móvil",
+    "tipo": "Moneda Virtual",
+    "precio": 9.99,
+    "minutosEntrega": 10,
+    "popularidad": 91,
+    "color3d": "#10b981",
+    "figura3d": "sphere",
+    "fechaFinPromo": "2026-12-04T23:59:59"
+  },
+  {
+    "id": "AMR-RBX1",
+    "juego": "Roblox",
+    "paquete": "800 Robux + Ítem Virtual",
+    "plataforma": "PC",
+    "tipo": "Tarjeta Digital",
+    "precio": 10.50,
+    "minutosEntrega": 3,
+    "popularidad": 95,
+    "color3d": "#ec4899",
+    "figura3d": "box",
+    "fechaFinPromo": "2026-12-10T23:59:59"
+  },
+  {
+    "id": "AMR-VAL1",
+    "juego": "Valorant",
+    "paquete": "1,000 Valorant Points (VP)",
+    "plataforma": "PC",
+    "tipo": "Código Prepago",
+    "precio": 11.25,
+    "minutosEntrega": 5,
+    "popularidad": 89,
+    "color3d": "#f43f5e",
+    "figura3d": "icosahedron",
+    "fechaFinPromo": "2026-12-07T23:59:59"
+  },
+  {
+    "id": "AMR-PSN1",
+    "juego": "PlayStation Plus Essential",
+    "paquete": "Membresía 1 Mes (Región USA)",
+    "plataforma": "Consola",
+    "tipo": "Membresía",
+    "precio": 11.50,
+    "minutosEntrega": 12,
+    "popularidad": 92,
+    "color3d": "#3b82f6",
+    "figura3d": "torus",
+    "fechaFinPromo": "2026-12-12T23:59:59"
+  }
+]

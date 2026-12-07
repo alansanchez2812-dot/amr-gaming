@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" fill="none">
+  <defs>
+    <linearGradient id="cyberGrad" x1="0" y1="0" x2="420" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="400" height="200" rx="24" fill="url(#cyberGrad)" stroke="#00f0ff" stroke-width="2" />
+  <polygon points="210,35 265,95 210,155 155,95" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="2.5" />
+  <polygon points="210,55 245,95 210,135 175,95" fill="#a855f7" fill-opacity="0.45" />
+  <text x="210" y="185" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" letter-spacing="3">
+    AMR DIGITAL VAULT • 3D &amp; AR READY
+  </text>
+</svg>
