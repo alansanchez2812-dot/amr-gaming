@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMR Gaming | Recargas Digitales, Multimedia y Arena VR/AR</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Componente Navbar -->
+  <div id="navbar-component"></div>
+
+  <!-- Hero Responsivo con Emblema Futurista Reconstructivo -->
+  <header class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7 text-center text-lg-start" data-aos="fade-right">
+        <span class="badge rounded-pill text-bg-dark border border-info mb-3 px-3 py-2 text-neon-cyan">
+          Entrega Directa por ID • Pagos Locales en Panamá
+        </span>
+        <h1 class="display-5 fw-bold mb-3 titulo-gamer">
+          Recarga tus Juegos Favoritos al <span class="text-neon-purple">Instante</span>
+        </h1>
+        <p class="lead text-secondary mb-4">
+          Diamantes, puntos, monedas y membresías multiplataforma con visualización holográfica en 3D, Realidad Virtual, Realidad Aumentada y multimedia interactiva.
+        </p>
+      </div>
+
+      <!-- Logo Principal Futurista con Animación de Deformación y Reconstrucción -->
+      <div class="col-lg-5 text-center" data-aos="fade-left">
+        <div class="amr-cyber-logo-box mx-auto" title="Pasa el cursor para activar reconstrucción holográfica">
+          <svg class="amr-cyber-svg" viewBox="0 0 420 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="amrGradCyan" x1="0" y1="0" x2="420" y2="300" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00f0ff"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+              <linearGradient id="amrCoreFill" x1="210" y1="45" x2="210" y2="255" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0f172a" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.95"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Anillo HUD Exterior Giratorio -->
+            <g id="amr-anillo-hud">
+              <circle cx="210" cy="145" r="126" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="18 10 4 10"/>
+              <circle cx="210" cy="145" r="112" stroke="#a855f7" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="45 20"/>
+            </g>
+
+            <!-- Ala Cibernética Izquierda -->
+            <g id="amr-ala-izq">
+              <polygon points="105,95 45,120 65,145 35,165 105,195 92,145" fill="#00f0ff" fill-opacity="0.18" stroke="#00f0ff" stroke-width="2.2"/>
+              <line x1="55" y1="132" x2="95" y2="132" stroke="#a855f7" stroke-width="2"/>
+            </g>
+
+            <!-- Ala Cibernética Derecha -->
+            <g id="amr-ala-der">
+              <polygon points="315,95 375,120 355,145 385,165 315,195 328,145" fill="#a855f7" fill-opacity="0.22" stroke="#a855f7" stroke-width="2.2"/>
+              <line x1="325" y1="158" x2="365" y2="158" stroke="#00f0ff" stroke-width="2"/>
+            </g>
+
+            <!-- Escudo Hexagonal Principal -->
+            <g id="amr-escudo-hex">
+              <polygon points="210,32 308,88 308,202 210,258 112,202 112,88" fill="url(#amrCoreFill)" stroke="url(#amrGradCyan)" stroke-width="3.5"/>
+              <polygon points="210,46 295,95 295,195 210,244 125,195 125,95" fill="none" stroke="#00f0ff" stroke-opacity="0.4" stroke-width="1.2"/>
+            </g>
+
+            <!-- Núcleo Central y Tipografía AMR GAMING -->
+            <g id="amr-nucleo-central">
+              <polygon points="210,62 232,84 210,106 188,84" fill="#00f0ff" fill-opacity="0.3" stroke="#00f0ff" stroke-width="2"/>
+              <text x="210" y="156" fill="#ffffff" font-family="Orbitron, sans-serif" font-weight="900" font-size="48" text-anchor="middle" letter-spacing="4">
+                AMR
+              </text>
+              <rect x="142" y="170" width="136" height="24" rx="4" fill="#00f0ff" fill-opacity="0.16" stroke="#00f0ff" stroke-width="1.2"/>
+              <text x="210" y="186" fill="#00f0ff" font-family="Orbitron, sans-serif" font-weight="700" font-size="13" text-anchor="middle" letter-spacing="5">
+                GAMING
+              </text>
+              <text x="210" y="218" fill="#c084fc" font-family="sans-serif" font-weight="700" font-size="9.5" text-anchor="middle" letter-spacing="2.5">
+                NEXT-GEN DIGITAL VAULT
+              </text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Métricas dinámicas -->
+    <div class="row g-3 justify-content-center mt-4 text-center" id="metricas-tienda"></div>
+  </header>
+
+  <!-- Panel de Filtros y Datos del Jugador -->
+  <section class="container mb-4" data-aos="fade-up">
+    <div class="glass-card p-4">
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-md-4">
+          <label for="input-uid" class="form-label small text-neon-cyan fw-semibold">
+            1. Tu ID de Jugador / GamerTag (Requerido)
+          </label>
+          <input type="text" id="input-uid" class="form-control bg-dark text-light border-info" placeholder="Ej. 518492031 o GamerPTY#10" />
+        </div>
+        <div class="col-12 col-md-3">
+          <label for="buscador-juegos" class="form-label small text-secondary">2. Buscar juego o paquete</label>
+          <input type="text" id="buscador-juegos" class="form-control bg-dark text-light border-secondary" placeholder="Ej. Free Fire, Robux..." />
+        </div>
+        <div class="col-6 col-md-3">
+          <label for="filtro-plataforma" class="form-label small text-secondary">3. Plataforma</label>
+          <select id="filtro-plataforma" class="form-select bg-dark text-light border-secondary">
+            <option value="TODOS">Todas las plataformas</option>
+            <option value="Móvil">Móvil (Android / iOS)</option>
+            <option value="PC">PC Gaming</option>
+            <option value="Consola">Consola (PS / Xbox)</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label for="orden-paquetes" class="form-label small text-secondary">4. Ordenar por</label>
+          <select id="orden-paquetes" class="form-select bg-dark text-light border-secondary">
+            <option value="popular">Más populares</option>
+            <option value="precio-asc">Menor precio</option>
+            <option value="precio-desc">Mayor precio</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Recargas -->
+  <main class="container pb-5">
+    <div id="contenedor-recargas" class="row g-4"></div>
+  </main>
+
+  <!-- Sección de Realidad Virtual (VR) y Realidad Aumentada (AR) -->
+  <section id="seccion-vrar" class="container pb-5">
+    <div id="contenedor-vrar-component"></div>
+  </section>
+
+  <!-- Componentes Finales: Video, Audio, Geolocalización, Creadores, Inglés y Motivación -->
+  <div id="extras-final-component"></div>
+
+  <!-- Offcanvas Carrito -->
+  <div class="offcanvas offcanvas-end glass-card border-start border-secondary" tabindex="-1" id="panelCarrito">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <h5 class="offcanvas-title text-neon-cyan fw-bold titulo-gamer">Orden de Recarga AMR</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <div>
+        <div class="p-2 rounded bg-dark border border-secondary small mb-3">
+          <div><strong>ID Destino:</strong> <span id="resumen-uid" class="text-warning">Sin ingresar</span></div>
+          <div class="text-info mt-1" id="tiempo-entrega-estimado">Agrega un paquete para calcular entrega</div>
+        </div>
+        <ul class="list-group list-group-flush" id="lista-carrito"></ul>
+      </div>
+      <div class="pt-3 border-top border-secondary">
+        <div class="mb-3">
+          <label for="metodo-pago" class="form-label small text-secondary">Método de pago local:</label>
+          <select id="metodo-pago" class="form-select form-select-sm bg-dark text-light border-secondary">
+            <option value="Yappy">Yappy (Acreditación inmediata)</option>
+            <option value="Transferencia ACH">Transferencia Bancaria</option>
+            <option value="Efectivo Campus">Efectivo en Campus Universitario</option>
+          </select>
+        </div>
+        <div class="d-flex justify-content-between fs-5 fw-bold mb-3">
+          <span>Total a Pagar:</span>
+          <span class="text-neon-cyan" id="total-carrito">$0.00</span>
+        </div>
+        <button id="btn-procesar-orden" class="btn btn-neon w-100 fw-bold">
+          Confirmar Recarga
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Comprobante Digital -->
+  <div class="modal fade" id="modalComprobante" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card border border-info">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title text-neon-cyan fw-bold">✅ Comprobante de Orden AMR Gaming</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="cuerpo-comprobante"></div>
+        <div class="modal-footer border-secondary">
+          <button type="button" class="btn btn-neon fw-bold" data-bs-dismiss="modal">Listo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/App.js"></script>
+</body>
+</html>
